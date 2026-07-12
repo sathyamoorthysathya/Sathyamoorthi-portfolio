@@ -1,0 +1,18 @@
+{
+  "name": "Sathyamoorthi V Portfolio",
+  "short_name": "SV Portfolio",
+  "description": "AI Engineer & Full Stack Developer portfolio — production RAG, agents, and enterprise systems.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/images/2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
